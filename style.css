@@ -331,7 +331,7 @@ input::placeholder {
     height: 100%;
     border-radius: inherit;
     background-color: green;
-    transition: width 0.4s ease, background-color 0.3s;
+    transition: width 0.4s ease, background-color 0.5s;
 }
 
 footer {
@@ -351,7 +351,7 @@ body.dark {
     --border: #394155;
     --accent: #8795ff;
     --accent-dark: #7180f0;
-    --shadow: 0 16px 45px rgba(0, 0, 0, 0.18);
+    --shadow: 0 16px 60px rgba(0, 0, 0, 0.18);
     background: #171c28;
     color: white;
 }
@@ -392,7 +392,7 @@ body.dark .btn-secondary:hover {
     }
 
     .form-grid {
-        gap: 15px 10px;
+        gap: 17px 10px;
     }
 
     .button-row {
