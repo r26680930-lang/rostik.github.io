@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Planner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="app">
+        <header class="header">
+            <div class="logo">✈</div>
+            <p class="eyebrow">ВАШЕ СЛЕДУЮЩЕЕ ПРИКЛЮЧЕНИЕ</p>
+            <h1>Travel Planner</h1>
+            <p class="subtitle">Спланируй своё идеальное путешествие!</p>
+        </header>
+
+        <section class="planner-card">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">ПЛАНИРОВАНИЕ</p>
+                    <h2>Настрой поездку</h2>
+                </div>
+                <span class="heading-icon">🌍</span>
+            </div>
+
+            <div class="form-grid">
+                <div class="field field-wide">
+                    <label for="destination">Направление путешествия</label>
+                    <select id="destination">
+                        <option value="almaty">Алматы</option>
+                        <option value="astana">Астана</option>
+                        <option value="burabay">Бурабай</option>
+                        <option value="turkestan">Туркестан</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="days">Количество дней</label>
+                    <input type="number" id="days" min="1" value="5" placeholder="Например, 5">
+                </div>
+
+                <div class="field">
+                    <label for="people">Количество человек</label>
+                    <input type="number" id="people" min="1" value="2" placeholder="Например, 2">
+                </div>
+
+                <div class="field field-wide">
+                    <label for="comfort">Тип отдыха</label>
+                    <select id="comfort">
+                        <option value="economy">Эконом</option>
+                        <option value="comfort" selected>Комфорт</option>
+                        <option value="luxury">Люкс</option>
+                    </select>
+                </div>
+
+                <div class="field field-wide">
+                    <label for="budget">Ваш бюджет (₸)</label>
+                    <input type="number" id="budget" min="1" placeholder="Введите сумму бюджета">
+                    <div class="budget-live">
+                        <p>Ваш бюджет: <strong><span id="budgetValue">0</span> ₸</strong></p>
+                        <span id="budgetHint" class="budget-hint"></span>
+                    </div>
+                </div>
+
+                <div class="field field-wide theme-field">
+                    <label for="theme">Оформление</label>
+                    <select id="theme">
+                        <option value="light">☀ Светлая тема</option>
+                        <option value="dark">🌙 Тёмная тема</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="button-row">
+                <button type="button" id="calculateBtn" class="btn btn-primary">Рассчитать путешествие <span>→</span></button>
+                <button type="button" id="resetBtn" class="btn btn-secondary">Сбросить</button>
+            </div>
+        </section>
+
+        <section class="destination-card">
+            <div class="card-icon">📍</div>
+            <div>
+                <p class="eyebrow">ВАШЕ НАПРАВЛЕНИЕ</p>
+                <h2>Немного о городе</h2>
+                <div id="destinationInfo">
+                    Здесь появится информация о выбранном направлении.
+                </div>
+            </div>
+        </section>
+
+        <section class="result-card">
+            <div class="result-top">
+                <div>
+                    <p class="eyebrow">ВАШ ПЛАН</p>
+                    <h2>Результат расчёта</h2>
+                </div>
+                <span class="result-icon">🧳</span>
+            </div>
+
+            <div id="result" aria-live="polite">
+                <p>Выберите параметры путешествия и нажмите «Рассчитать».</p>
+            </div>
+
+            <div class="progress-area">
+                <div class="progress-label">
+                    <span>Использование бюджета</span>
+                    <span>Стоимость поездки</span>
+                </div>
+                <div class="progress-container">
+                    <div id="progressBar"></div>
+                </div>
+            </div>
+        </section>
+
+        <footer>Планируй с удовольствием · Travel Planner</footer>
+    </main>
+</body>
+</html>
